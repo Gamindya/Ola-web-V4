@@ -1,0 +1,238 @@
+@media screen and (max-width:1500px){
+    :root{
+    /*========== colors ==========*/
+
+    --primary-color:#000530;
+    --secondary-color:#ffffff;
+    --letter-color:#f1cd96;
+    --letter-color2:#FF3D00;
+
+
+    /*======== font sizes ========*/
+
+    --fs-s:0.9rem;
+    --fs-n:1rem;
+    --fs-m:1.125rem;
+    --fs-l:1.5rem;
+    --fs-xl:2rem;
+    --fs-xxl:2.3rem;
+
+    /*======== font-weight ========*/
+
+    --fw-normal:400;
+    --fw-medium:500;
+    --fw-bold:600;
+    --fw-bolder:700;
+
+
+    /*======== border radius ========*/
+
+    --br-s:8px;
+    --br-m:30px;
+    --br-circle:50%;
+
+
+    /*======== site max width ========*/
+
+    --site-max-width:700px;
+    --site-max-width2:250px;
+
+    }
+
+   
+
+    .top-div{
+        background-size: cover;
+
+    }
+    header{
+        max-width: var(--site-max-width2);
+        margin-left: 0px;
+        height: 100vh;
+        position: fixed;
+        display: none; /* The JavaScript will override this when opening the menu */
+        opacity: 0.98;
+        top: 0;
+        left: 0;
+        z-index: 1002;
+    }
+
+    .nav-list{
+        display: grid;
+        align-content: start;
+        
+    }
+    .nav-bar{
+        align-items: center;
+        
+    }
+    .nav-item{
+        align-items: center;
+    }
+
+    /*====hero section====*/
+
+    
+    .br-div{display:none;}
+
+    div.top-div{
+        height: 700px;
+    }
+
+    .hero-text{
+        display: grid;
+        align-items: center;
+        margin: 10px;
+        align-content: center;
+
+    }
+    
+    div.hero-buttons{
+        display: grid;
+        align-items: center;
+        align-content: center;
+        gap: 10px;
+    }
+    a.btn{
+        margin-top: 10px;
+        padding: 10px;
+        text-align: center;
+    }
+
+    div.declaration{
+        display: grid;
+        align-content: center;
+        margin: 10px auto;
+        align-items: center;
+        padding: 10px;
+        max-width: 500px;
+        text-align: center;
+        
+        
+    }
+
+
+    .owners{
+        display: grid;
+        align-items: center;
+    }
+    div.dec-text-div{
+        display: grid;
+        text-align: center;
+        align-content: center;
+        margin: 10px auto;
+        max-width: 500px;
+       
+       
+    }
+
+    .div-img{
+        display:grid;
+        align-content: center;
+        margin: auto;
+    }
+    .pic-div{
+        display: grid;
+        margin: auto;
+        gap: 20px;
+        align-items: center;
+        
+    }
+
+    /*=======menu buttons=======*/
+
+    button.open-btn{
+        display: block;
+        width: 40px;
+        height: 40px;
+        background:url(images/menu2.png);
+        background-size: cover;
+        top: 40px;
+        right: 40px;
+        border: none;
+        position: fixed;
+        z-index: 1001;
+    }
+
+    button.close-btn{
+        display: none; /* This is inside the header, so it's currently double-hidden. */
+        width: 30px;
+        height: 30px;
+        position: absolute;
+        background:url(images/cross2.png);
+        background-size: cover;
+        top: 40px;
+        right: 40px;
+        border:none;
+        z-index: 10;
+       
+        
+    }
+
+    button.close-btn:hover, button.open-btn:hover{
+        cursor: pointer;
+        transform: scale(0.8);
+        
+    }
+
+    .sec-gallery{
+        display: grid;
+        margin :auto;
+        align-items: center;
+        align-content: center;
+
+    }
+    .gallery-div{
+        display: grid;
+        margin: auto;
+
+    }
+
+    .container-outside{
+        display:grid;
+    }
+    img.gal-img{
+        border-radius: var(--fs-m);
+        border: 2px solid transparent;
+        
+    }
+
+    .reservation-section{
+        display:grid;
+    }
+    .book-items{
+        display:grid;
+        gap: 50px;
+    }
+    .div-item-room, .div-item-vehicles, .div-item-table{
+        width: 200px;
+        height: 250px;
+    }
+
+    .contact-section{
+        display: grid;
+        margin: auto;
+         width: 500px;
+    }
+    .contact-section-div{
+        display: grid;
+        margin: auto;
+         margin-left:10px;
+         width: 400px;
+    }
+    .top{
+        display: none;
+    }
+
+    .bottom{
+        display: grid;
+        margin-left:10px;
+        margin-top: 80px;
+        gap: 150px;
+    }
+   
+
+
+
+
+}

@@ -1,0 +1,273 @@
+
+:root{
+    /*========== colors ==========*/
+
+    --primary-color:#05042c;
+    --secondary-color:#ffffff;
+    --letter-color:#f1cd96;
+    --letter-color2:#FF3D00;
+
+
+    /*======== font sizes ========*/
+
+    --fs-s:0.9rem;
+    --fs-n:1rem;
+    --fs-m:1.125rem;
+    --fs-l:1.5rem;
+    --fs-xl:2rem;
+    --fs-xxl:2.3rem;
+
+    /*======== font-weight ========*/
+
+    --fw-normal:400;
+    --fw-medium:500;
+    --fw-bold:600;
+    --fw-bolder:700;
+
+
+    /*======== border radius ========*/
+
+    --br-s:8px;
+    --br-m:30px;
+    --br-circle:50%;
+
+
+    /*======== site max width ========*/
+
+    --site-max-width:1400px;
+    --site-max-width2:1550px;
+
+}
+
+a{text-decoration: none;
+}
+
+body{
+    overflow: hidden;
+}
+
+.menu{
+    align-content: center;
+    text-align: center;
+    color: var(--letter-color);
+    width: var(--site-max-width);
+    align-items: center;
+    
+    margin: auto;
+    padding: 30px;
+    padding-left: 100px;
+    
+
+}
+
+.menu-text{
+    font-size: var(--fs-xxl);
+    font-weight: var(--fw-bolder);
+    margin-bottom: 40px;
+}
+
+.menu-parts{
+    display:flex;
+    gap: 30px;
+
+}
+
+.inside-menu-1,.inside-menu-2,.inside-menu-3,.inside-menu-4 {
+    display: grid;
+    gap: 30px;
+    width: fit-content;
+    
+}
+.box{
+    border:  2px solid var(--letter-color);
+    border-radius: var(--br-m);
+    color: var(--letter-color);
+    height: 300px;
+    width: 300px;
+    transition: filter 0.5s ease;
+    transition: 0.5s ease;
+}
+
+.box:hover{
+    transform: scale(1.05);
+    filter: brightness(0.7);
+}
+.starter{
+    background: url(images/appetizers.jpg);
+    background-size:cover;
+    border-radius: var(--br-m);
+}
+.main-dishes{
+    background: url(images/dish.png);
+    background-size:cover;
+    border-radius: var(--br-m);
+}
+.seafood{
+    background: url(images/seafood.jpg);
+    background-size:cover;
+    border-radius: var(--br-m);
+}
+.vegi{
+    background: url(images/vegi.jpg);
+    background-size:cover;
+    border-radius: var(--br-m);
+}
+.dessert{
+    background: url(images/dessert.webp);
+    background-size:cover;
+    border-radius: var(--br-m);
+}
+.bevarage{
+    background: url(images/beverages.webp);
+    background-size:cover;
+    border-radius: var(--br-m);
+}
+.special{
+    height: 640px;
+    background: url(images/special.jpg);
+    background-size:cover;
+    border-radius: var(--br-m);
+}
+
+.box1,.box2,.box3,.box4,.box5,.box6{
+    margin-top: 80%;
+    font-weight: var(--fw-bolder);
+}
+
+.box7{
+    margin-top: 190%;
+}
+
+@media screen and (max-width:1500px){
+
+    :root{
+    /*========== colors ==========*/
+
+    --primary-color:#05042c;
+    --secondary-color:#ffffff;
+    --letter-color:#f1cd96;
+    --letter-color2:#FF3D00;
+
+
+    /*======== font sizes ========*/
+
+    --fs-s:0.9rem;
+    --fs-n:1rem;
+    --fs-m:1.125rem;
+    --fs-l:1.5rem;
+    --fs-xl:2rem;
+    --fs-xxl:2.3rem;
+
+    /*======== font-weight ========*/
+
+    --fw-normal:400;
+    --fw-medium:500;
+    --fw-bold:600;
+    --fw-bolder:700;
+
+
+    /*======== border radius ========*/
+
+    --br-s:8px;
+    --br-m:30px;
+    --br-circle:50%;
+
+
+    /*======== site max width ========*/
+
+    --site-max-width:300px;
+    --site-max-width2:1550px;
+
+}
+
+.menu{
+    display: grid;
+    align-items: center;
+    max-width: var(--site-max-width);
+    text-align: center;
+    padding-left: 50px;
+
+}
+
+body{
+    overflow: visible;
+}
+.menu-text{
+    align-self: center;
+}
+.menu-parts{
+    display: grid;
+    max-width: var(--site-max-width);
+
+
+
+}
+.starter{
+    background: url(images/appetizers.jpg);
+    background-size:cover;
+    border-radius: var(--br-m);
+    width: 300px;
+    height: 150px;
+}
+.main-dishes{
+    background: url(images/dish.png);
+    background-size:cover;
+    border-radius: var(--br-m);
+    width: 300px;
+    height: 150px;
+}
+.seafood{
+    background: url(images/seafood.jpg);
+    background-size:cover;
+    border-radius: var(--br-m);
+    width: 300px;
+    height: 150px;
+}
+.vegi{
+    background: url(images/vegi.jpg);
+    background-size:cover;
+    border-radius: var(--br-m);
+    width: 300px;
+    height: 150px;
+}
+.dessert{
+    background: url(images/dessert.webp);
+    background-size:cover;
+    border-radius: var(--br-m);
+    width: 300px;
+    height: 150px;
+}
+.bevarage{
+    background: url(images/beverages.webp);
+    background-size:cover;
+    border-radius: var(--br-m);
+    width: 300px;
+    height: 150px;
+}
+.special{
+    height: 640px;
+    background: url(images/special.jpg);
+    background-size:cover;
+    border-radius: var(--br-m);
+    width: 300px;
+    height: 150px;
+}
+
+.inside-menu-1,.inside-menu-2,.inside-menu-3,.inside-menu-4{
+    display: grid;
+    align-items: center;
+    text-align: center;
+}
+
+.box1,.box2,.box3,.box4,.box5,.box6,.box7{
+    margin-top: 5%;
+    font-weight: var(--fw-bolder);
+    background: var(--primary-color);
+    margin-top: 30%;
+}
+
+
+
+
+}
+

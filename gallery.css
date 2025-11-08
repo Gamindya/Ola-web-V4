@@ -1,0 +1,138 @@
+/* ========== Parallax Gallery ========== */
+
+.parallax-gallery {
+  text-align: center;
+  color: var(--letter-color);
+  margin-top: 100px;
+}
+
+.gallery-heading {
+  font-size: var(--fs-xxl);
+  margin-bottom: 40px;
+  color: var(--letter-color);
+}
+
+/*====================================================================*/
+.parallax {
+  position: relative;
+  background-attachment: fixed;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 600px;
+  border-radius: var(--br-m);
+  margin: 40px auto;
+  max-width: var(--site-max-width);
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+/* Overlay for text */
+.overlay {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  color: var(--secondary-color);
+  text-align: center;
+  padding: 20px;
+  font-size: var(--fs-l);
+  font-weight: var(--fw-bold);
+}
+
+/* Different images for each section */
+.parallax1 {
+  background-image: url('images/gall_img/food1.jpg');
+}
+
+.parallax2 {
+  background-image: url('images/gall_img/lagoon_fish.png');
+}
+
+.parallax3 {
+  background-image: url('images/gall_img/lobster.webp');
+}
+
+.parallax4 {
+  background-image: url('images/gall_img/milk_rice.webp');
+}
+.parallax5 {
+  background-image: url('images/gall_img/fruit_salad.avif');
+}
+
+.parallax6 {
+  background-image: url('images/gall_img/bevarages.jpg');
+}
+
+.parallax7 {
+  background-image: url('images/gall_img/bread.jpg');
+}
+
+.parallax8 {
+  background-image: url('images/gall_img/Pol-Rotti.jpg');
+}
+.parallax9 {
+  background-image: url('images/gall_img/Sri-Lanka tradition.jpg');
+}
+
+.parallax10 {
+  background-image: url('images/gall_img/wings.jpg');
+}
+
+.parallax11 {
+  background-image: url('images/f2.avif');
+}
+
+.parallax12 {
+  background-image: url('images/f3.webp');
+}
+.parallax13 {
+  background-image: url('images/f4.jpg');
+}
+
+.parallax14 {
+  background-image: url('images/f5.jpg');
+}
+
+.parallax15 {
+  background-image: url('images/f6.jpg');
+}
+
+.parallax16 {
+  background-image: url('images/f8.jpg');
+}
+.parallax17 {
+  background-image: url('images/r1.webp');
+}
+
+.parallax18 {
+  background-image: url('images/vegi.jpg');
+}
+
+.parallax19 {
+  background-image: url('images/gall_img/spicy.jpg');
+}
+
+.parallax20 {
+  background-image: url('images/gall_img/spicy2.jpg');
+}
+
+/* Subtle motion illusion */
+.parallax:hover {
+  transform: scale(1.02);
+  transition: 1.8s ease;
+  filter: brightness(1.05);
+}
+
+
+ @media screen and (max-width: 768px) {
+  .parallax {
+    background-attachment: scroll;
+    height: 300px;
+  }
+  .overlay {
+    font-size: var(--fs-n);
+    padding: 10px;
+  }
+}
+
